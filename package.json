@@ -1,0 +1,23 @@
+{
+  "name": "highlightjs-oxiby",
+  "version": "0.1.0",
+  "description": "Oxiby syntax highlighting plugin for highlight.js",
+  "main": "src/languages/oxiby.js",
+  "scripts": {
+    "prettier": "prettier -w --check ./src"
+  },
+  "keywords": [
+    "oxiby",
+    "hljs",
+    "highlightjs",
+    "highlight.js"
+  ],
+  "author": "Jimmy Cuadra",
+  "license": "Apache-2.0 WITH LLVM-exception",
+  "packageManager": "pnpm@10.20.0",
+  "type": "module",
+  "devDependencies": {
+    "highlight.js": "^11.11.1",
+    "prettier": "^3.6.2"
+  }
+}
